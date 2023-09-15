@@ -53,7 +53,7 @@ Daarna ben ik begonnen met het opzetten van mijn eigen database met custom types
                     <a href="{data.instagram}"><i class="fa fa-github"></i></a>
                 </li>
             </ul>
-```html
+```
 
 Ondanks mijn inspanningen kon ik echter niet zelfstandig een afbeelding laden. In mijn oorspronkelijke plannen had ik dit geschetst met een 'for each'-benadering, maar het lukte me niet om dit zelf te implementeren. Een ander hoogtepunt was het bouwen van een animatie om mijn logo te laten zien. Dit heb ik gedaan met behulp van keyframes. Hier is een voorbeeld van de keyframes die ik heb gemaakt:
 
