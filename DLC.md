@@ -27,6 +27,8 @@ Om de overgang van ontwerp naar code soepel te laten verlopen, maakte ik een bre
 
 Toen ik begon met mijn visitekaartje, stond ik voor een behoorlijke uitdaging. Gelukkig kon ik altijd op mijn klasgenoot Ralph rekenen, die slechts een Teams-oproep verwijderd was. Ralph was een grote hulp bij het opzetten van Svelte en Prismic, wat me de basis gaf om aan de slag te gaan. Hij nam me mee door het proces van het schrijven van code in page.server.js, en ik was dankbaar dat hij me hierbij heeft geholpen. Hier is een blik op wat we samen deden (zie screenshot van de code hieronder):
 
+* Dit stukje code wordt  gebruikt om inhoud van een Prismic CMS op te halen en in een webapplicatie te gebruiken.
+
 ```js
 import { createClient } from "$lib/prismicio"
 
