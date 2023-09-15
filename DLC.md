@@ -105,7 +105,10 @@ Ondanks mijn inspanningen kon ik echter niet zelfstandig een afbeelding laden. I
     }
 ```
 
-Integreren
+### Integreren
+
+***
+
 
 Voor de integratie van mijn visitekaartje koos ik voor het platform Vercel. Dit bleek een handige keuze te zijn, en ik wil graag delen hoe ik dit deed.
 
@@ -115,7 +118,10 @@ Eerst ging ik naar Vercel en logde ik in met mijn GitHub-account. Het was vrij e
 
 Nadat de integratie was voltooid, kreeg ik een live URL. Deze URL was cruciaal omdat ik deze kon gebruiken om mijn visitekaartje aan de wereld te tonen. Ik heb de live URL eenvoudigweg in mijn GitHub-repo onder 'About' geplakt.
 
-Testen
+### Testen
+
+***
+
 
 Eerlijk gezegd heb ik niet uitgebreid getest voor mijn visitekaartje, maar ik wil toch graag delen wat ik heb gedaan.
 
