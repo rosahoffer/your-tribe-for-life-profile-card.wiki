@@ -12,7 +12,7 @@ Door deze documentatie te bestuderen, heb ik geleerd hoe ik Svelte kan gebruiken
 ### Ontwerpen
 ***
 
-n de ontwerpfase heb ik Figma gebruikt om mijn visitekaartje te creëren. Dit platform stelde me in staat om mijn ideeën visueel tot leven te brengen en alle details zorgvuldig af te stemmen. Als persoonlijke touch ontwierp ik mijn eigen logo en koos ik voor de kleuren roze en paars, omdat ik deze kleuren aantrekkelijk vind. Deze kleurkeuze weerspiegelt mijn eigen smaak en stijl. Je kunt mijn volledige ontwerp [hier](https://www.figma.com/file/1oipWQUC7EAIkGbEuc5C9N/Profile-Card?type=design&node-id=0%3A1&mode=design&t=akW8LjzJVDVcIQuD-1) bekijken. 
+In de ontwerpfase heb ik Figma gebruikt om mijn visitekaartje te creëren. Dit platform stelde me in staat om mijn ideeën visueel tot leven te brengen en alle details zorgvuldig af te stemmen. Als persoonlijke touch ontwierp ik mijn eigen logo en koos ik voor de kleuren roze en paars, omdat ik deze kleuren aantrekkelijk vind. Deze kleurkeuze weerspiegelt mijn eigen smaak en stijl. Je kunt mijn volledige ontwerp [hier](https://www.figma.com/file/1oipWQUC7EAIkGbEuc5C9N/Profile-Card?type=design&node-id=0%3A1&mode=design&t=akW8LjzJVDVcIQuD-1) bekijken. 
 
 <img width="800" alt="Schermafbeelding 2023-09-13 om 23 45 08" src="https://github.com/rosahoffer/your-tribe-for-life-profile-card/assets/112861375/9acc4584-34cb-46cf-8b43-c8d5eb5ac55a">
 
