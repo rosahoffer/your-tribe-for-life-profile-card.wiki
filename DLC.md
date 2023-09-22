@@ -29,6 +29,8 @@ Toen ik begon met mijn visitekaartje, stond ik voor een behoorlijke uitdaging. G
 
 * Dit stukje code wordt  gebruikt om inhoud van een Prismic CMS op te halen en in een webapplicatie te gebruiken.
 
+**_Prismic data ophalen_**
+
 ```js
 import { createClient } from "$lib/prismicio"
 
@@ -41,6 +43,8 @@ export async function load({fetch, request}){
 ```
 
 Daarna ben ik begonnen met het opzetten van mijn eigen database met custom types en slaagde erin om deze in mijn code te integreren. Dit is een fragment van mijn code waarin ik dit deed:
+
+**_Data verwerking in HTML_**
 
 ```html
 
@@ -58,6 +62,8 @@ Daarna ben ik begonnen met het opzetten van mijn eigen database met custom types
 ```
 
 Ondanks mijn inspanningen kon ik echter niet zelfstandig een afbeelding laden. In mijn oorspronkelijke plannen had ik dit geschetst met een 'for each'-benadering, maar het lukte me niet om dit zelf te implementeren. Een ander hoogtepunt was het bouwen van een animatie om mijn logo te laten zien. Dit heb ik gedaan met behulp van keyframes. Dit heb ik gedaan door middel van een [bron](https://codepen.io/Mestika/pen/KVXVWE) op CodePen Hier is een voorbeeld van de keyframes die ik heb gemaakt:
+
+**_Logo animatie_**
 
 ```css
 
