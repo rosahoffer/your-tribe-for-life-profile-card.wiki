@@ -57,7 +57,7 @@ Daarna ben ik begonnen met het opzetten van mijn eigen database met custom types
             </ul>
 ```
 
-Ondanks mijn inspanningen kon ik echter niet zelfstandig een afbeelding laden. In mijn oorspronkelijke plannen had ik dit geschetst met een 'for each'-benadering, maar het lukte me niet om dit zelf te implementeren. Een ander hoogtepunt was het bouwen van een animatie om mijn logo te laten zien. Dit heb ik gedaan met behulp van keyframes. Hier is een voorbeeld van de keyframes die ik heb gemaakt:
+Ondanks mijn inspanningen kon ik echter niet zelfstandig een afbeelding laden. In mijn oorspronkelijke plannen had ik dit geschetst met een 'for each'-benadering, maar het lukte me niet om dit zelf te implementeren. Een ander hoogtepunt was het bouwen van een animatie om mijn logo te laten zien. Dit heb ik gedaan met behulp van keyframes. Dit heb ik gedaan door middel van een [bron](https://codepen.io/Mestika/pen/KVXVWE) op CodePen Hier is een voorbeeld van de keyframes die ik heb gemaakt:
 
 ```css
 
